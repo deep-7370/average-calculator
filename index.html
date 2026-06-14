@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Average Calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Average Calculator</h2>
+
+        <table>
+            <tr>
+                <th>Number 1</th>
+                <th>Number 2</th>
+                <th>Number 3</th>
+                <th>Average</th>
+            </tr>
+
+            <tr>
+                <td><input type="number" id="num1"></td>
+                <td><input type="number" id="num2"></td>
+                <td><input type="number" id="num3"></td>
+                <td><input type="text" id="avg" readonly></td>
+            </tr>
+        </table>
+
+        <button onclick="calculateAverage()">
+            Calculate Average
+        </button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
